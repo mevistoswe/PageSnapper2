@@ -1,0 +1,18 @@
+@PageSnapper_Host = https://localhost:5001
+@ApiKey = change-me
+
+### Health
+GET {{PageSnapper_Host}}/health
+
+### Desktop viewport screenshot
+GET {{PageSnapper_Host}}/api/screenshot?url=https://example.com&mode=desktop&capture=viewport
+X-Api-Key: {{ApiKey}}
+
+### Mobile fullpage screenshot
+GET {{PageSnapper_Host}}/api/screenshot?url=https://example.com&mode=mobile&capture=fullpage
+X-Api-Key: {{ApiKey}}
+
+
+### Clean mobile screenshot
+GET {{PageSnapper.Api_HostAddress}}/api/screenshot?url=https://example.com&mode=mobile&capture=viewport&clean=true
+X-Api-Key: change-me

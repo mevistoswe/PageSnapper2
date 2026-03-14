@@ -1,0 +1,28 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PageSnapper.Api", "src\PageSnapper.Api\PageSnapper.Api.csproj", "{1E5D9F4A-10A5-4574-82E9-80B2D7D41441}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PageSnapper.Cli", "src\PageSnapper.Cli\PageSnapper.Cli.csproj", "{A76A52B0-D728-4F8B-B530-CEEE2F774857}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E5D9F4A-10A5-4574-82E9-80B2D7D41441}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E5D9F4A-10A5-4574-82E9-80B2D7D41441}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E5D9F4A-10A5-4574-82E9-80B2D7D41441}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E5D9F4A-10A5-4574-82E9-80B2D7D41441}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A76A52B0-D728-4F8B-B530-CEEE2F774857}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A76A52B0-D728-4F8B-B530-CEEE2F774857}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A76A52B0-D728-4F8B-B530-CEEE2F774857}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A76A52B0-D728-4F8B-B530-CEEE2F774857}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
